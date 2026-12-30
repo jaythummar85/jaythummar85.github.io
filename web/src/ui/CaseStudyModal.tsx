@@ -5,17 +5,35 @@ import type { WorkSection } from "../data/works";
 const technologyGroups = [
   {
     name: "Mobile",
-    tools: ["React Native", "TypeScript", "Firebase Realtime Database"],
+    tools: ["React Native", "TypeScript", "Javascript", "iOS Native Module"],
   },
   {
     name: "Connectivity & APIs",
-    tools: ["Bluetooth", "PayFort SDK", "Private Firmware"],
+    tools: [
+      "Bluetooth",
+      "PayFort SDK",
+      "Private Firmware",
+      "React Query",
+      "In-app purchases",
+      "Firebase Analytics",
+      "Firebase Crashlytics",
+      "Firebase Realtime Database",
+    ],
   },
-  { name: "Testing", tools: ["Jest", "Appium", "Playwright"] },
-  { name: "CI / CD", tools: ["Git", "CI/CD", "npm", "Fastlane", "Jenkins"] },
+  { name: "Testing", tools: ["Jest", "Appium", "Playwright", "Detox"] },
+  {
+    name: "CI / CD",
+    tools: ["Git", "CI/CD", "npm", "Fastlane", "Jenkins", "Bitrise"],
+  },
   {
     name: "Release",
-    tools: ["In-app purchases", "Release Android APK", "Web Build"],
+    tools: [
+      "App Store",
+      "Play Store",
+      "Test Flight",
+      "Google Play Console",
+      "Web Build",
+    ],
   },
   {
     name: "State & AI",
@@ -180,6 +198,14 @@ export default function CaseStudyModal({
                 study.heroImages?.length
                   ? "case-dialog-visual has-screens"
                   : "case-dialog-visual"
+              }
+              style={
+                study.heroBackground
+                  ? {
+                      backgroundColor: study.heroBackground,
+                      borderColor: study.heroBackground,
+                    }
+                  : undefined
               }
             >
               {study.heroDevice === "iphone16" && study.heroImages?.length ? (

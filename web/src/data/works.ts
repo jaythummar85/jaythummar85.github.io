@@ -47,6 +47,7 @@ export interface WorkSection {
     heroImage?: string;
     heroImages?: string[];
     heroDevice?: "iphone16";
+    heroBackground?: string;
     heroStatusColor?: string;
     heroStatusForeground?: string;
     projectCase?: {
@@ -95,7 +96,7 @@ export const WORKS: Record<"en", WorksLang> = {
         id: "ad",
         no: "01",
         title: "Winnow",
-        tagline: "Conexus Techlabs PVT LTD",
+        tagline: "AI-powered food waste tracking for smarter kitchens.",
         caseStudy: {
           role: "Frontend Developer",
           company: "Conexus Techlabs PVT LTD",
@@ -135,9 +136,10 @@ export const WORKS: Record<"en", WorksLang> = {
             "AI agents",
             "Playwright",
             "Sentry",
-            "Release Android APK",
+            "Google Play Console",
             "Web Build",
             "Private Firmware",
+            "Javascript",
           ],
           description:
             "Winnow helps commercial kitchens track and reduce food waste. VisionAI records food disposal automatically, while Winnow Foresight predicts production needs. Used in more than 3,500 locations across 90 countries, the system helps clients reduce food waste by 50% and food costs by 2–8%.",
@@ -158,7 +160,7 @@ export const WORKS: Record<"en", WorksLang> = {
         id: "omed",
         no: "02",
         title: "OMED",
-        tagline: "IN",
+        tagline: "Connecting breath analysis to mobile health.",
         caseStudy: {
           role: "Frontend Developer",
           heroDevice: "iphone16",
@@ -166,9 +168,24 @@ export const WORKS: Record<"en", WorksLang> = {
           heroImages: [
             `${import.meta.env.BASE_URL}images/omed/breath-session.png`,
           ],
-          platform: "Android",
-          delivery: "Google Play",
-          technologies: ["Redux Toolkit", "React Context", "Bluetooth"],
+          team: "2",
+          delivery: "App Store & Google Play Store",
+          company: "Conexus Techlabs PVT LTD",
+          technologies: [
+            "React Native",
+            "Git",
+            "Redux Toolkit",
+            "React Query",
+            "Sentry",
+            "Bitrise",
+            "App Store",
+            "Play Store",
+            "Test Flight",
+            "Google Play Console",
+            "Private Firmware",
+            "Bluetooth",
+            "TypeScript",
+          ],
           description:
             "OMED Health pairs a handheld breath analyzer with a companion mobile app. The app guides users through sampling, records hydrogen and methane readings, and lets users log food, symptoms and lifestyle information alongside their results.",
           projectCase: {
@@ -209,7 +226,7 @@ export const WORKS: Record<"en", WorksLang> = {
         id: "nattyhatty",
         no: "03",
         title: "Natty Hatty",
-        tagline: "",
+        tagline: "Bringing sports, schedules, and families together.",
         caseStudy: {
           role: "React Native Developer",
           heroDevice: "iphone16",
@@ -217,12 +234,19 @@ export const WORKS: Record<"en", WorksLang> = {
             `${import.meta.env.BASE_URL}images/natty-hatty/home.png`,
           ],
           company: "Natty Hatty PVT LTD",
+          team: "3",
+          delivery: "App Store & Google Play Store",
           technologies: [
             "React Native",
+            "Git",
             "TypeScript",
             "Appium",
-            "Git",
-            "CI/CD",
+            "Sentry",
+            "App Store",
+            "Play Store",
+            "Test Flight",
+            "Google Play Console",
+            "TypeScript",
           ],
           description:
             "Natty Hatty helps families find local sports programs and facilities. Parents can register for programs, book spaces and keep track of events in one app. Coaches and clubs use the wider platform to manage teams and schedules.",
@@ -267,23 +291,28 @@ export const WORKS: Record<"en", WorksLang> = {
         id: "megathy",
         no: "04",
         title: "Megathy",
-        tagline: "Food & Grocery Delivery Application",
+        tagline:
+          "Grocery and food delivery with secure payments and order tracking.",
         caseStudy: {
           role: "React Native Developer",
           company: "Logistic Infotech PVT LTD",
           team: "Sole developer",
-          platform: "iOS and Android",
-          delivery: "App Store and Google Play",
+          delivery: "App Store & Google Play Store",
           heroImages: [
             `${import.meta.env.BASE_URL}images/megathy/home.png`,
             `${import.meta.env.BASE_URL}images/megathy/checkout.png`,
           ],
           technologies: [
             "React Native",
-            "PayFort SDK",
-            "npm",
+            "Git",
             "Jest",
-            "TypeScript",
+            "PayFort SDK",
+            "Sentry",
+            "App Store",
+            "Play Store",
+            "Firebase Analytics",
+            "iOS Native Module",
+            "Javascript",
           ],
           description:
             "Megathy is a grocery and food delivery app in Saudi Arabia. Customers can browse products, choose a delivery time, pay by cash or card and track their order on a map.",
@@ -328,20 +357,29 @@ export const WORKS: Record<"en", WorksLang> = {
         id: "meditation-moves",
         no: "05",
         title: "Meditation Moves",
-        tagline: "",
+        tagline:
+          "Guided Tai Chi and Qigong sessions for mindful movement and breathing.",
         caseStudy: {
           role: "React Native Developer",
           heroDevice: "iphone16",
           company: "Logistic Infotech PVT LTD",
-          platform: "iOS and Android",
+          team: "Sole developer",
           delivery: "App Store and Google Play",
           heroImages: [
             `${import.meta.env.BASE_URL}images/meditation-moves/session.png`,
           ],
           technologies: [
-            "React Native",
             "Firebase Realtime Database",
+            "Firebase Crashlytics",
             "In-app purchases",
+            "React Native",
+            "Git",
+            "Detox",
+            "App Store",
+            "Play Store",
+            "Test Flight",
+            "Google Play Console",
+            "TypeScript",
           ],
           description:
             "Meditation Moves offers short guided sessions using Tai Chi and Qigong. Master Li teaches breathing and body alignment through movement. The app is now listed as PulseQi on the App Store.",
@@ -387,9 +425,12 @@ export const WORKS: Record<"en", WorksLang> = {
         title: "Get in Touch",
         tagline: "Find me online",
         contacts: [
-          { name: "LinkedIn", url: "https://www.linkedin.com/" },
+          {
+            name: "LinkedIn",
+            url: "https://www.linkedin.com/in/jay-thummar-0494b998",
+          },
           { name: "GitHub", url: "https://github.com/jaythummar85/" },
-          { name: "Medium", url: "https://medium.com/" },
+          { name: "Medium", url: "https://medium.com/@iamdevjay" },
           {
             name: "Curriculum Vitae (CV)",
             url: `${import.meta.env.BASE_URL}cv/resume.pdf`,
