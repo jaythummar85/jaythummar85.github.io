@@ -13,13 +13,8 @@
 
 <p align="center">
   <a href="https://about.senbuzy.com/">Live Demo</a> |
-  <a href="#quick-start">Quick Start</a> |
-  <a href="#make-it-yours">Make It Yours</a> |
-  <a href="#swapping-the-character-model">Swap the Model</a> |
   <a href="#tutorials">Tutorials</a> |
   <a href="#deploy">Deploy</a> |
-  <a href="#source-vs-no-code">Source vs No-Code</a> |
-  <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
