@@ -259,11 +259,11 @@ export const WORKS: Record<'en', WorksLang> = {
       {
         id: 'contact',
         no: '06',
-        title: 'Contact',
+        title: 'Get in Touch',
         tagline: 'Find me online',
         contacts: [
           { name: 'LinkedIn', url: 'https://www.linkedin.com/' },
-          { name: 'GitHub', url: 'https://github.com/' },
+          { name: 'GitHub', url: 'https://github.com/jaythummar85/' },
           { name: 'Medium', url: 'https://medium.com/' },
           { name: 'Curriculum Vitae (CV)', url: `${import.meta.env.BASE_URL}cv/resume.pdf` },
         ],

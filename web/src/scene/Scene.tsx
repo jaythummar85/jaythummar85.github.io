@@ -298,7 +298,7 @@ function Man2({
     const a = 1 - Math.pow(cam.damping, dt)
 
     // 1) Compute continuous index s from résumé anchors in document coordinates:
-    //    At the top s≈-1; with sysu centered s=0; hotsar=1 … zooop=4.
+    //    At the top s≈-1; with sysu centered s=0; logistic=1 … conexus=4.
     if (!anchorEls.current) {
       anchorEls.current = POINTS.map((n) => document.querySelector(`[data-point="${n}"]`))
     }

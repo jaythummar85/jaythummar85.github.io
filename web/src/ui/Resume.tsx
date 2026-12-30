@@ -53,8 +53,8 @@ const RESUME: Record<"en", { title: string; entries: ResumeEntry[] }> = {
         place: "Logistic Infotech PVT LTD",
         role: "React Native Developer",
         logo: {
-          src: `${import.meta.env.BASE_URL}images/hotsar.png`,
-          alt: "HOTSAR",
+          src: `${import.meta.env.BASE_URL}images/logistic.png`,
+          alt: "Logistic Infotech",
         },
         points: [
           "Led a project involving five stakeholders, ensuring effective collaboration, timely delivery, and alignment with project objectives.",
@@ -71,7 +71,7 @@ const RESUME: Record<"en", { title: string; entries: ResumeEntry[] }> = {
         role: "React Native Developer Cum Project Lead",
         logo: {
           src: `${import.meta.env.BASE_URL}images/tark.png`,
-          alt: "Bad Printer Studio",
+          alt: "Tark Technology",
         },
         points: [
           "Project Lead · team of 6",
@@ -89,7 +89,7 @@ const RESUME: Record<"en", { title: string; entries: ResumeEntry[] }> = {
         role: "React Native Developer Cum Project Lead",
         logo: {
           src: `${import.meta.env.BASE_URL}images/nattyhatty.png`,
-          alt: "Bad Printer Studio",
+          alt: "Natty Hatty PVT LTD",
         },
         points: [
           "Developed and launched an innovative sports team management tool, streamlining scheduling, communication, and facility bookings, reduced administrative workload by 40% and increased team efficiency by 25%.",
@@ -102,7 +102,7 @@ const RESUME: Record<"en", { title: string; entries: ResumeEntry[] }> = {
         role: "React Native Developer Cum Project Lead",
         logo: {
           src: `${import.meta.env.BASE_URL}images/conexus.png`,
-          alt: "Conexus Tech Labs",
+          alt: "Conexus Tech Labs PVT LTD",
         },
         points: [
           "Gained hands-on experience working with Bluetooth and AI-configured devices.",

@@ -433,7 +433,7 @@ canvas {
 }
 
 .tl-points li::before {
-  content: '—';
+  content: '•';
   position: absolute;
   left: 0;
   color: var(--muted);

@@ -155,8 +155,8 @@ export default function App() {
           <span className="hm-name">Jay Thummar</span>
           <span>Software Engineer</span>
         </div>
-        <div className="hero-meta hm-tr">Portfolio — 2026</div>
-        <div className="hero-meta hm-bl">Code · Art · Play</div>
+        <div className="hero-meta hm-tr">Portfolio — 2027</div>
+        <div className="hero-meta hm-bl">Code · Art · Explore</div>
         <div className="hero-meta hm-right">Based in Gujarat</div>
       </motion.div>
 
