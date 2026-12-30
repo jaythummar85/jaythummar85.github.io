@@ -247,6 +247,9 @@ export const WORKS: Record<"en", WorksLang> = {
             "Test Flight",
             "Google Play Console",
             "TypeScript",
+            "Pay-U Payment SDK",
+            "Redux Toolkit",
+            "React Query",
           ],
           description:
             "Natty Hatty helps families find local sports programs and facilities. Parents can register for programs, book spaces and keep track of events in one app. Coaches and clubs use the wider platform to manage teams and schedules.",
@@ -313,6 +316,7 @@ export const WORKS: Record<"en", WorksLang> = {
             "Firebase Analytics",
             "iOS Native Module",
             "Javascript",
+            "Redux Saga",
           ],
           description:
             "Megathy is a grocery and food delivery app in Saudi Arabia. Customers can browse products, choose a delivery time, pay by cash or card and track their order on a map.",
@@ -371,6 +375,7 @@ export const WORKS: Record<"en", WorksLang> = {
           technologies: [
             "Firebase Realtime Database",
             "Firebase Crashlytics",
+            "Firebase Analytics",
             "In-app purchases",
             "React Native",
             "Git",
@@ -380,6 +385,7 @@ export const WORKS: Record<"en", WorksLang> = {
             "Test Flight",
             "Google Play Console",
             "TypeScript",
+            "Redux Saga",
           ],
           description:
             "Meditation Moves offers short guided sessions using Tai Chi and Qigong. Master Li teaches breathing and body alignment through movement. The app is now listed as PulseQi on the App Store.",

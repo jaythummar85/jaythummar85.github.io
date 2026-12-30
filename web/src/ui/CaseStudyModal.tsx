@@ -16,8 +16,8 @@ const technologyGroups = [
       "React Query",
       "In-app purchases",
       "Firebase Analytics",
-      "Firebase Crashlytics",
       "Firebase Realtime Database",
+      "Pay-U Payment SDK",
     ],
   },
   { name: "Testing", tools: ["Jest", "Appium", "Playwright", "Detox"] },
@@ -44,9 +44,10 @@ const technologyGroups = [
       "React Context",
       "RAG",
       "AI agents",
+      "Redux Saga",
     ],
   },
-  { name: "Observability", tools: ["Sentry"] },
+  { name: "Observability", tools: ["Sentry", "Firebase Crashlytics"] },
 ];
 
 function IOSStatusBar({
