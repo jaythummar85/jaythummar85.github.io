@@ -47,6 +47,7 @@ export interface WorkSection {
     heroImage?: string;
     heroImages?: string[];
     heroDevice?: "iphone16";
+    heroIcon?: boolean;
     heroBackground?: string;
     heroStatusColor?: string;
     heroStatusForeground?: string;
@@ -230,8 +231,11 @@ export const WORKS: Record<"en", WorksLang> = {
         caseStudy: {
           role: "React Native Developer",
           heroDevice: "iphone16",
+          heroIcon: true,
+          heroStatusColor: "#fafafa",
+          heroStatusForeground: "#111111",
           heroImages: [
-            `${import.meta.env.BASE_URL}images/natty-hatty/home.png`,
+            `${import.meta.env.BASE_URL}images/natty-hatty/icon.png`,
           ],
           company: "Natty Hatty PVT LTD",
           team: "3",

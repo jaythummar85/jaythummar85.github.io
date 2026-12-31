@@ -105,7 +105,7 @@ function Entry({ entry, index }: { entry: ResumeEntry; index: number }) {
         </motion.div>
         <motion.div className="tl-head" variants={itemV}>
           {entry.logo && (
-            <span className="tl-logo-chip">
+            <span className="tl-logo-chip" style={{ background: entry.logo.background, padding: entry.logo.padding }}>
               <img src={entry.logo.src} alt={entry.logo.alt} loading="lazy" />
             </span>
           )}

@@ -1,6 +1,6 @@
 import { Suspense, useMemo, useRef, useEffect, type MutableRefObject } from 'react'
 import { useThree, useFrame } from '@react-three/fiber'
-import { useGLTF } from '@react-three/drei'
+import { useGLTF, useTexture } from '@react-three/drei'
 import { EffectComposer, Bloom, DepthOfField, SMAA } from '@react-three/postprocessing'
 import * as THREE from 'three'
 import Env from './Env'
@@ -148,6 +148,7 @@ function Man2({
 
   const get = useThree((s) => s.get)
   const { scene, animations } = useGLTF(`${import.meta.env.BASE_URL}models/me.glb`)
+  const tarkTexture = useTexture(`${import.meta.env.BASE_URL}images/tark-sticker.png`)
 
   // Clone the model and collect eye objects, focus anchors, the glb camera, and per-anchor depth-of-field settings.
   const { model, eyes, points, startPoint, glbCam, focusNode, dof } = useMemo(() => {
@@ -161,6 +162,34 @@ function Man2({
       if (o.isMesh) {
         o.castShadow = true
         o.receiveShadow = true
+      }
+      if (o.isMesh && o.name === 'sticker5') {
+        // Map the square Tark logo onto the original sticker plane in physical units.
+        o.geometry = o.geometry.clone()
+        const uv = o.geometry.getAttribute('uv')
+        for (let i = 0; i < uv.count; i++) {
+          uv.setXY(i, (uv.getX(i) * 2048 - 409.5) / 171.7 + 0.5,
+            (uv.getY(i) * 2730 - 1412) / 214 + 0.5)
+        }
+        uv.needsUpdate = true
+        tarkTexture.flipY = false
+        tarkTexture.colorSpace = THREE.SRGBColorSpace
+        tarkTexture.needsUpdate = true
+        const material = new THREE.MeshBasicMaterial({
+          map: tarkTexture, side: THREE.DoubleSide, toneMapped: false,
+          polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1,
+        })
+        material.onBeforeCompile = (shader) => {
+          shader.fragmentShader = shader.fragmentShader.replace('#include <map_fragment>', `
+            vec2 edge = abs(vMapUv - 0.5);
+            vec2 corner = max(edge - vec2(0.425), vec2(0.0));
+            if (max(edge.x, edge.y) > 0.5 || length(corner) > 0.075) discard;
+            #include <map_fragment>
+          `)
+        }
+        o.material = material
+        o.castShadow = false
+        o.receiveShadow = false
       }
       if (o.isCamera) glbCam = o
       // Hero anchor: support legacy focus-start and intro3d standard name focus-0.
@@ -220,7 +249,7 @@ function Man2({
         worksRange: effRange(works),
       },
     }
-  }, [scene])
+  }, [scene, tarkTexture])
 
   // Read total camera frames from CameraAction; fall back to the longest clip or the default résumé, entrance, and pan duration.
   // Works segment frames are [RESUME_FRAMES, totalFrames], based on the glb (100 frames in me.glb).

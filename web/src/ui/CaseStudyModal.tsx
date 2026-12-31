@@ -211,7 +211,7 @@ export default function CaseStudyModal({
             >
               {study.heroDevice === "iphone16" && study.heroImages?.length ? (
                 <div className="case-dialog-iphone">
-                  <div className="case-dialog-iphone-screen">
+                  <div className={study.heroIcon ? "case-dialog-iphone-screen has-icon" : "case-dialog-iphone-screen"}>
                     <img
                       src={study.heroImages[0]}
                       alt={`${section.title} app screen`}

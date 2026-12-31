@@ -11,7 +11,7 @@ export interface ResumeEntry {
   period: string;
   place: string;
   role?: string;
-  logo?: { src: string; alt: string };
+  logo?: { src: string; alt: string; background?: string; padding?: number };
   points?: string[];
   groups?: ResumeGroup[];
 }
@@ -30,8 +30,9 @@ export const RESUME: Record<"en", { title: string; entries: ResumeEntry[] }> = {
         place: "Logistic Infotech PVT LTD",
         role: "React Native Developer",
         logo: {
-          src: `${import.meta.env.BASE_URL}images/logistic.png`,
+          src: `${import.meta.env.BASE_URL}images/logistic-infotech.svg`,
           alt: "Logistic Infotech",
+          background: "#ffffff",
         },
         points: [
           "Led a project involving five stakeholders, ensuring effective collaboration, timely delivery, and alignment with project objectives.",
@@ -47,8 +48,9 @@ export const RESUME: Record<"en", { title: string; entries: ResumeEntry[] }> = {
         place: "Tark Technology",
         role: "React Native Developer Cum Project Lead",
         logo: {
-          src: `${import.meta.env.BASE_URL}images/tark.png`,
+          src: `${import.meta.env.BASE_URL}images/tark.svg`,
           alt: "Tark Technology",
+          background: "transparent",
         },
         points: [
           "Project Lead · team of 6",
@@ -65,8 +67,10 @@ export const RESUME: Record<"en", { title: string; entries: ResumeEntry[] }> = {
         place: "Natty Hatty PVT LTD",
         role: "React Native Developer Cum Project Lead",
         logo: {
-          src: `${import.meta.env.BASE_URL}images/nattyhatty.png`,
+          src: `${import.meta.env.BASE_URL}images/natty-hatty/logo.svg`,
           alt: "Natty Hatty PVT LTD",
+          background: "transparent",
+          padding: 0,
         },
         points: [
           "Developed and launched an innovative sports team management tool, streamlining scheduling, communication, and facility bookings, reduced administrative workload by 40% and increased team efficiency by 25%.",
@@ -78,8 +82,9 @@ export const RESUME: Record<"en", { title: string; entries: ResumeEntry[] }> = {
         place: "Conexus Techlabs PVT LTD",
         role: "React Native Developer Cum Project Lead",
         logo: {
-          src: `${import.meta.env.BASE_URL}images/conexus.png`,
+          src: `${import.meta.env.BASE_URL}images/conexus.svg`,
           alt: "Conexus Tech Labs PVT LTD",
+          background: "#202323",
         },
         points: [
           "Gained hands-on experience working with Bluetooth and AI-configured devices.",
